@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:mangrove_slab",
+    "minecraft:mangrove_slab"
+  ],
+  "result": {
+    "id": "minecraft:mangrove_planks",
+    "count": 1
+  },
+  "category": "building",
+  "group": "undo_slabs"
+}

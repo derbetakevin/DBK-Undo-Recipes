@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:jungle_button"
+  ],
+  "result": {
+    "id": "minecraft:jungle_planks",
+    "count": 1
+  },
+  "category": "building",
+  "group": "undo_buttons"
+}

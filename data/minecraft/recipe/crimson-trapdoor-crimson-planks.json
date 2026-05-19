@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:crimson_trapdoor",
+    "minecraft:crimson_trapdoor"
+  ],
+  "result": {
+    "id": "minecraft:crimson_planks",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_trapdoors"
+}

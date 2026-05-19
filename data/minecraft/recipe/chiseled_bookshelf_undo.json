@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:chiseled_bookshelf"
+  ],
+  "result": {
+    "id": "minecraft:oak_slab",
+    "count": 3
+  },
+  "category": "building",
+  "group": "undo_bookshelfs"
+}

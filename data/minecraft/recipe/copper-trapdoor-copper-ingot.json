@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:copper_trapdoor",
+    "minecraft:copper_trapdoor"
+  ],
+  "result": {
+    "id": "minecraft:copper_ingot",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_trapdoors"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:dark_oak_door",
+    "minecraft:dark_oak_door",
+    "minecraft:dark_oak_door"
+  ],
+  "result": {
+    "id": "minecraft:dark_oak_planks",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_doors"
+}

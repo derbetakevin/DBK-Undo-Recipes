@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:blue_banner"
+  ],
+  "result": {
+    "id": "minecraft:blue_wool",
+    "count": 6
+  },
+  "category": "misc",
+  "group": "undo_banners"
+}

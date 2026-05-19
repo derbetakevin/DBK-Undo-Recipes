@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:spruce_button"
+  ],
+  "result": {
+    "id": "minecraft:spruce_planks",
+    "count": 1
+  },
+  "category": "building",
+  "group": "undo_buttons"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:warped_door",
+    "minecraft:warped_door",
+    "minecraft:warped_door"
+  ],
+  "result": {
+    "id": "minecraft:warped_planks",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_doors"
+}

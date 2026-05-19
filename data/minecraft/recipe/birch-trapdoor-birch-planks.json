@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:birch_trapdoor",
+    "minecraft:birch_trapdoor"
+  ],
+  "result": {
+    "id": "minecraft:birch_planks",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_trapdoors"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:pink_banner"
+  ],
+  "result": {
+    "id": "minecraft:pink_wool",
+    "count": 6
+  },
+  "category": "misc",
+  "group": "undo_banners"
+}

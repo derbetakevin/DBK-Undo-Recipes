@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:deepslate_tile_stairs",
+    "minecraft:deepslate_tile_stairs",
+    "minecraft:deepslate_tile_stairs",
+    "minecraft:deepslate_tile_stairs"
+  ],
+  "result": {
+    "id": "minecraft:deepslate_tiles",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_stairs"
+}

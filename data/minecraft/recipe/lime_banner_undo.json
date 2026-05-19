@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:lime_banner"
+  ],
+  "result": {
+    "id": "minecraft:lime_wool",
+    "count": 6
+  },
+  "category": "misc",
+  "group": "undo_banners"
+}

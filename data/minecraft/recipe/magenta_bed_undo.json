@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:magenta_bed"
+  ],
+  "result": {
+    "id": "minecraft:magenta_wool",
+    "count": 3
+  },
+  "category": "misc",
+  "group": "undo_beds"
+}

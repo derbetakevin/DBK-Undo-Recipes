@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:jungle_door",
+    "minecraft:jungle_door",
+    "minecraft:jungle_door"
+  ],
+  "result": {
+    "id": "minecraft:jungle_planks",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_doors"
+}

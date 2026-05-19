@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:jungle_fence_gate"
+  ],
+  "result": {
+    "id": "minecraft:jungle_planks",
+    "count": 2
+  },
+  "category": "building",
+  "group": "undo_fence_gates"
+}

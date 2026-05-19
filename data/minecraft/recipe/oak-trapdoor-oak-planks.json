@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:oak_trapdoor",
+    "minecraft:oak_trapdoor"
+  ],
+  "result": {
+    "id": "minecraft:oak_planks",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_trapdoors"
+}

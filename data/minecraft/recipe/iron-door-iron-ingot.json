@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:iron_door",
+    "minecraft:iron_door",
+    "minecraft:iron_door"
+  ],
+  "result": {
+    "id": "minecraft:iron_ingot",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_doors"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:jungle_hanging_sign"
+  ],
+  "result": {
+    "id": "minecraft:stripped_jungle_log",
+    "count": 1
+  },
+  "category": "building",
+  "group": "undo_hanging_signs"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:mangrove_fence_gate"
+  ],
+  "result": {
+    "id": "minecraft:mangrove_planks",
+    "count": 2
+  },
+  "category": "building",
+  "group": "undo_fence_gates"
+}

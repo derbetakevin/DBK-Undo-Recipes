@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:spruce_trapdoor",
+    "minecraft:spruce_trapdoor"
+  ],
+  "result": {
+    "id": "minecraft:spruce_planks",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_trapdoors"
+}

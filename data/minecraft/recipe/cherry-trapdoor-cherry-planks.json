@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:cherry_trapdoor",
+    "minecraft:cherry_trapdoor"
+  ],
+  "result": {
+    "id": "minecraft:cherry_planks",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_trapdoors"
+}

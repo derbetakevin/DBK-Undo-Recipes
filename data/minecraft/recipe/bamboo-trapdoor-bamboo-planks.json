@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:bamboo_trapdoor",
+    "minecraft:bamboo_trapdoor"
+  ],
+  "result": {
+    "id": "minecraft:bamboo_planks",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_trapdoors"
+}

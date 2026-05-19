@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:blackstone_slab",
+    "minecraft:blackstone_slab"
+  ],
+  "result": {
+    "id": "minecraft:blackstone",
+    "count": 1
+  },
+  "category": "building",
+  "group": "undo_slabs"
+}

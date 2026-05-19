@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:waxed_exposed_copper_door",
+    "minecraft:waxed_exposed_copper_door",
+    "minecraft:waxed_exposed_copper_door"
+  ],
+  "result": {
+    "id": "minecraft:copper_ingot",
+    "count": 6
+  },
+  "category": "building",
+  "group": "undo_doors"
+}
